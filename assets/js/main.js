@@ -39,7 +39,7 @@
   });
 
   /* Lien actif selon la section visible */
-  const sections = ['accueil', 'services', 'apropos', 'tarifs', 'realisations', 'contact']
+  const sections = ['accueil', 'services', 'produits', 'apropos', 'tarifs', 'realisations', 'contact']
     .map((id) => document.getElementById(id)).filter(Boolean);
   const navObserver = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
