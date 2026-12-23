@@ -164,6 +164,23 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--teal)}
 .service-link{font-weight:800;font-size:.88rem}
 .service-link:hover{text-decoration:underline}
 
+/* ---------- Produits MS ---------- */
+.products-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.product-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.product-img{position:relative;height:210px;overflow:hidden;background:#fff}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.product-card:hover .product-img img{transform:scale(1.07)}
+.product-badge{position:absolute;top:14px;left:14px;background:var(--lime);color:var(--ink);font-size:.72rem;font-weight:800;padding:5px 12px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+.product-body{padding:22px 22px 18px}
+.product-body h3{font-size:1.08rem;margin-bottom:8px;line-height:1.3}
+.product-body p{font-size:.88rem;color:var(--muted);margin-bottom:14px}
+.product-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.product-tags span{font-size:.74rem;font-weight:700;color:var(--teal);background:var(--soft);border:1px solid var(--line);padding:4px 11px;border-radius:999px}
+.product-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px dashed var(--line);padding-top:14px;font-size:.83rem;font-weight:600;color:var(--muted)}
+.product-foot a{font-weight:800;white-space:nowrap}
+.product-foot a:hover{text-decoration:underline}
+
 /* ---------- À propos ---------- */
 .about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:60px;align-items:center}
 .about-visual{position:relative}
@@ -360,7 +377,7 @@ input[type=range]{width:100%;accent-color:var(--teal);height:6px;cursor:pointer}
 @media (max-width:1024px){
   .hero-grid,.about-grid,.devis-grid,.contact-grid,.faq-grid{grid-template-columns:1fr;gap:44px}
   .hero-visual{max-width:560px;margin:0 auto;width:100%}
-  .services-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .services-grid,.gallery-grid,.products-grid{grid-template-columns:repeat(2,1fr)}
   .pricing-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto}
   .steps{grid-template-columns:repeat(2,1fr)}
   .footer-grid{grid-template-columns:1fr 1fr}
